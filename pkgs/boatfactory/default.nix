@@ -18,17 +18,17 @@ let
 
   hash =
     {
-      aarch64-darwin = "sha256-0ID2efOHr0ggscQRsTSgCumVhlh93dfRcukRW0MuMhI=";
-      x86_64-darwin = "sha256-ccWfIlfzLvO+ejuyEqzBkMFl2sgBmmBzOv39PP7gY4c=";
-      aarch64-linux = "sha256-wJEqOxU7h/DMPGjl7V4qtNQ4IS316tma7PMxEHuKsKM=";
-      x86_64-linux = "sha256-NQ8MfCBuE6o6gk7yVuaytQ8LFKv6/Nucw6mMKZZ+sp8=";
+      aarch64-darwin = "sha256-b7+tmAZHsbnmkLiX+judtWcF2KwXRiO7vTM36IoK3sw=";
+      x86_64-darwin = "sha256-OpdoSGW9o661PKNps/4lht7lMk+t6e/oRqMk3YHaFgc=";
+      aarch64-linux = "sha256-oIgaFrdAMigjbgk4HqOCnbzmj8J2j7ZRAcKfwYPDp1A=";
+      x86_64-linux = "sha256-jzVW7j5DcCz95mrUzgSWXevQUFtkJ3niKFV3jZ6IgIU=";
     }
     .${stdenv.hostPlatform.system}
       or (throw "boatfactory: unsupported system ${stdenv.hostPlatform.system}");
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "boatfactory";
-  version = "12.5.1";
+  version = "12.6.0";
 
   strictDeps = true;
   __structuredAttrs = true;
